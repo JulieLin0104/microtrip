@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>MicroTrip 微旅滑滑 — 每日微任務深度旅遊規劃</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+</head>
+<body>
+  <div class="desktop-backdrop">
+    <div class="desktop-promo">
+      <div class="promo-badge">Mobile-First Interactive Prototype</div>
+      <h1>MicroTrip 微旅滑滑</h1>
+      <p>每天 1～2 分鐘，透過多源在地化滑卡與雙版本路線對比，告別規劃焦慮與資訊過載。</p>
+      <div class="promo-quick-actions" id="desktopQuickControls">
+        <!-- Dynamically populated demo controls -->
+      </div>
+    </div>
+
+    <div class="phone-shell" id="phoneShell">
+      <div class="phone-notch" aria-hidden="true">
+        <span class="notch-speaker"></span>
+        <span class="notch-cam"></span>
+      </div>
+
+      <header class="app-header" id="appHeader">
+        <!-- Rendered by app.js -->
+      </header>
+
+      <main class="app-main" id="appMain">
+        <!-- Active stage view rendered here -->
+      </main>
+
+      <nav class="bottom-nav" id="bottomNav" aria-label="主要導覽">
+        <!-- Rendered by app.js -->
+      </nav>
+
+      <div class="modal-root" id="modalRoot" aria-hidden="true"></div>
+      <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
